@@ -4,7 +4,7 @@ Include at least one block diagram showing all hardware components and interacti
 
 
 # Target Build System
-I am using buildroot for my final project.
+I am using buildroot for my final project, configured to target an ARM64-based architecture.
 
 # Hardware Platform
 I am using a Raspberry Pi 3B+ for my hardware platform. I am also implementing some other hardware components from the Freenove Starter Kit (FNK0020).
@@ -36,9 +36,6 @@ We request X additional repositories for application Y and Z.
 
 # Group Overview
 N/A. Completing the project on my own.
-
-## Team project members:
-N/A
 
 # Schedule Page
 The project schedule page can be found [here](https://github.com/cu-ecen-aeld/final-project-gcalgaro/wiki/Final-Project-Assignment-Schedule-Page).
