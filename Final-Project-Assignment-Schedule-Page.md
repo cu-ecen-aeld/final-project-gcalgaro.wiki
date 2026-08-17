@@ -1,5 +1,5 @@
-## Status Icons
-Please use these status icons for the status column:
+## Status Icon Legend
+Below are the icons with their descriptions:
 
 :x: Not started (Issue should include DoD)
 
