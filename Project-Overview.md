@@ -41,4 +41,4 @@ N/A. Completing the project on my own.
 N/A
 
 # Schedule Page
-The project schedule page can be found [here] (https://github.com/cu-ecen-aeld/final-project-gcalgaro/wiki/Final-Project-Assignment-Schedule-Page).
+The project schedule page can be found [here](https://github.com/cu-ecen-aeld/final-project-gcalgaro/wiki/Final-Project-Assignment-Schedule-Page).
