@@ -12,9 +12,9 @@ Below are the icons with their descriptions:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :heavy_plus_sign:  | Gino              | [Yocto Environment Setup](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/1) |
-| Sprint 1     | :red_circle:       | Gino              | [Package XYZ1 Addition](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/2) |
-| Sprint 1     | :x:                | Gino              | [DansAESDAwesomeApp initial implementation](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/3) |
-| Sprint 2     | :red_circle:       | Gino              | [Add feature XYZ2 to DansAESDAwesomeApp](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/4) |
-| Sprint 2     | :red_circle:       | Gino              | [DansAESDAwesomeApp Integration with project XYZ1 ](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/5) |
-| Sprint 3     | :red_circle:       | Gino              | [DansAESDAwesomeApp add feature XYZ3](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/6) |
+| Sprint 1     | :heavy_plus_sign:  | Gino              | [Setup and deploy buildroot to hardware](https://github.com/gcalgaro/final-project-assignment-gcalgaro/issues/1) |
+| Sprint 1     | :heavy_plus_sign:  | Gino              | [Gather and assemble additional hardware components](https://github.com/gcalgaro/final-project-assignment-gcalgaro/issues/2) |
+| Sprint 2     | :red_circle:       | Gino              | [Preliminary implementation of controller app](https://github.com/gcalgaro/final-project-assignment-gcalgaro/issues/3) |
+| Sprint 2     | :red_circle:       | Gino              | [Integrate controller app with joystick and servo](https://github.com/gcalgaro/final-project-assignment-gcalgaro/issues/4) |
+| Sprint 3     | :red_circle:       | Gino              | [Implement data logging and daemonize controller app](https://github.com/gcalgaro/final-project-assignment-gcalgaro/issues/5) |
+| Sprint 3     | :red_circle:       | Gino              | [Integrate LCD screen to show current state](https://github.com/gcalgaro/final-project-assignment-gcalgaro/issues/6) |
