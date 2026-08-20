@@ -14,7 +14,7 @@ Below are the icons with their descriptions:
 | ---------------- | -------------      | ---------------- | ---------------- |
 | Sprint 1     | :heavy_check_mark:  | gcalgaro              | [Setup and deploy buildroot to hardware](https://github.com/gcalgaro/final-project-assignment-gcalgaro/issues/1) |
 | Sprint 1     | :heavy_check_mark:  | gcalgaro              | [Gather and assemble additional hardware components](https://github.com/gcalgaro/final-project-assignment-gcalgaro/issues/2) |
-| Sprint 2     | :red_circle:       | gcalgaro              | [Preliminary implementation of controller app](https://github.com/gcalgaro/final-project-assignment-gcalgaro/issues/3) |
-| Sprint 2     | :red_circle:       | gcalgaro              | [Integrate controller app with joystick and servo](https://github.com/gcalgaro/final-project-assignment-gcalgaro/issues/4) |
+| Sprint 2     | :heavy_plus_sign:       | gcalgaro              | [Preliminary implementation of controller app](https://github.com/gcalgaro/final-project-assignment-gcalgaro/issues/3) |
+| Sprint 2     | :heavy_plus_sign:       | gcalgaro              | [Integrate controller app with joystick and servo](https://github.com/gcalgaro/final-project-assignment-gcalgaro/issues/4) |
 | Sprint 3     | :red_circle:       | gcalgaro              | [Implement data logging and daemonize controller app](https://github.com/gcalgaro/final-project-assignment-gcalgaro/issues/5) |
 | Sprint 3     | :red_circle:       | gcalgaro              | [Integrate LCD screen to show current state](https://github.com/gcalgaro/final-project-assignment-gcalgaro/issues/6) |
