@@ -18,7 +18,7 @@ As mentioned above, I will be utilizing hardware from the publicly available [Fr
  I am using the code base for Assignment 5 Part 2 as my starting point, as it uses a solid base configuration of buildroot. I will also be utilizing log writing logic and components, makefiles, daemonization and rootfs overlays.
 
 # New Content
-New to the project will be implementing real-time hardware inputs/outputs. Although we have touched on this topic briefly in class, we have not had to implement this functionality in past assignments.
+New to the project will be implementing real-time GPIO with the Raspberry Pi. Although we have touched on the topic of real-time inputs/outputs briefly in class, we have not had to implement this functionality in past assignments.
 
 # Shared Material
 N/A.
