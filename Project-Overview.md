@@ -1,7 +1,7 @@
 # Overview
 For my final project, I will be implementing a simple controller app that takes in hardware inputs (in this case, from a joystick) and converts the signals to control a servo motor. The app will be deployed to a buildroot image on a Raspberry Pi 3B+, and it will feature functionalities that we have gone over throughout the course series (daemonization, makefiles, rootfs overlays, data logging, etc.). The build will also feature an LCD screen for data display.
 
-![hardwaremap](hardwaremap.png)
+![hardwaremap](https://github.com/cu-ecen-aeld/final-project-gcalgaro/blob/main/hardwaremap.png)
 
 # Target Build System
 I am using buildroot for my final project, configured to target an ARM64-based architecture for a Raspberry Pi 3B+.
