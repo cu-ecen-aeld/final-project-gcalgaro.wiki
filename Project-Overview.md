@@ -18,9 +18,7 @@ As mentioned above, I will be utilizing hardware from the publicly available [Fr
  I am using the code base for Assignment 5 Part 2 as my starting point, as it uses a solid base configuration of buildroot. I will also be utilizing log writing logic and components, makefiles, daemonization and rootfs overlays.
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
-
-New to the project will be implementing real-time hardware inputs, 
+New to the project will be implementing real-time hardware inputs/outputs. Although we have touched on this topic briefly in class, we have not had to implement this functionality in past assignments.
 
 # Shared Material
 N/A.
