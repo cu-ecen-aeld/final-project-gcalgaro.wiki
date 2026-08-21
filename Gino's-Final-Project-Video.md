@@ -5,9 +5,10 @@ This page provide's an overview of Gino's contribution to the AESD Final Project
 Link to video [here]().
 
 The video demonstrates:
+* General Overview and Purpose
 * Initial ControllerApp simulation without hardware inputs
-* ...
-* ...
+* Development of hardware integration
+* Final build with Raspberry Pi utilizing buildroot image
 
 ## Challenges
 My most difficult challenges when implementing this project were:
@@ -18,6 +19,6 @@ My most difficult challenges when implementing this project were:
 
 ## Lessons Learned
 The most important topics I learned from this project were:
-* ...
+* Always research your development packages _before_ coding your implementation. I could have saved myself a lot of headaches had I researched `WiringPi` support with buildroot before I went ahead and coded my project by using it. If I would have researched more, I could have discovered the `libgpiod` library and used it instead. Although this library is quite different from `WiringPi`, the task of implementing GPIO pins would have been taken care of and natively supported by buildroot from the get-go.
 * ...
 * ...
