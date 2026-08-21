@@ -33,3 +33,6 @@ N/A. Completing the project on my own.
 
 # Schedule Page
 The project schedule page can be found [here](https://github.com/cu-ecen-aeld/final-project-gcalgaro/wiki/Final-Project-Assignment-Schedule-Page).
+
+# Student Video Demo
+Click [here]() to view the Video Demo page.
