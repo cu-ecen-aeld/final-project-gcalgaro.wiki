@@ -16,5 +16,5 @@ Below are the icons with their descriptions:
 | Sprint 1     | :heavy_check_mark:  | gcalgaro              | [Gather and assemble additional hardware components](https://github.com/gcalgaro/final-project-assignment-gcalgaro/issues/2) |
 | Sprint 2     | :heavy_check_mark:       | gcalgaro              | [Preliminary implementation of controller app](https://github.com/gcalgaro/final-project-assignment-gcalgaro/issues/3) |
 | Sprint 2     | :heavy_check_mark:       | gcalgaro              | [Integrate controller app with joystick and servo](https://github.com/gcalgaro/final-project-assignment-gcalgaro/issues/4) |
-| Sprint 3     | :heavy_plus_sign:       | gcalgaro              | [Implement data logging and daemonize controller app](https://github.com/gcalgaro/final-project-assignment-gcalgaro/issues/5) |
-| Sprint 3     | :heavy_plus_sign:       | gcalgaro              | [Integrate LCD screen to show current state](https://github.com/gcalgaro/final-project-assignment-gcalgaro/issues/6) |
+| Sprint 3     | :heavy_check_mark:       | gcalgaro              | [Implement data logging and daemonize controller app](https://github.com/gcalgaro/final-project-assignment-gcalgaro/issues/5) |
+| Sprint 3     | :heavy_check_mark:       | gcalgaro              | [Integrate LCD screen to show current state](https://github.com/gcalgaro/final-project-assignment-gcalgaro/issues/6) |
