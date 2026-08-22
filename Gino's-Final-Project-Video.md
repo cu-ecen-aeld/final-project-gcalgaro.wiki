@@ -2,6 +2,9 @@
 This page provides an overview of Gino's contribution to the AESD Final Project
 
 # Video Outline
+
+[![Watch the video](https://github.com/cu-ecen-aeld/final-project-gcalgaro/blob/main/Screenshot%202026-08-21%20221841.png)](https://drive.google.com/file/d/1vO2A_jbzsip1TMfYoHcO1ZS13Pe29uzv/view?usp=drive_link)
+
 Link to video [here](https://drive.google.com/file/d/1vO2A_jbzsip1TMfYoHcO1ZS13Pe29uzv/view?usp=drive_link).
 
 The video demonstrates:
