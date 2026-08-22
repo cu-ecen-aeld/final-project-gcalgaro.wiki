@@ -2,7 +2,7 @@
 This page provide's an overview of Gino's contribution to the AESD Final Project
 
 # Video Outline
-Link to video [here]().
+Link to video [here](https://drive.google.com/file/d/1vO2A_jbzsip1TMfYoHcO1ZS13Pe29uzv/view?usp=drive_link).
 
 The video demonstrates:
 * General Overview and Purpose
